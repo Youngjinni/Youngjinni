@@ -7,7 +7,7 @@
 
 - **SQL 튜닝** — DBA 인턴십에서 30초 타임아웃으로 실패하던 쿼리들을 실행계획 분석으로 2초대까지 줄여 정상화 · [dba-experience](https://github.com/Youngjinni/dba-experience)
 - **MSA 백엔드** — 마이크로서비스 7개(Spring Boot 6 + FastAPI 1), JWT + Redis 토큰 회전, 토스페이먼츠 월 자동결제 · [MLWEB](https://github.com/Youngjinni/MLWEB)
-- **머신러닝** — LSTM 삼성전자 종가 예측(MAPE 1.52%), ResNet50 전이학습 소고기 마블링 등급 분류 · [ml-projects](https://github.com/Youngjinni/ml-projects)
+- **머신러닝** — LSTM 삼성전자 종가 예측(MAPE 1.52%, 6만 원 기준 평균 900원 오차), ResNet50 전이학습 소고기 마블링 등급 분류 · [ml-projects](https://github.com/Youngjinni/ml-projects)
 
 ## 기술
 
